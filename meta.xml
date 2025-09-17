@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1.0">
+<name>Swiss-GC Wii</name>
+<version>0.0</version>
+	<release_date>20250916</release_date>
+<coder>emukidid</coder>
+<short_description>Swiss-gc</short_description>
+<long_description>Swiss - The swiss army knife of GameCube homebrew 
+</long_description>
+<ahb_access/>
+</app>
